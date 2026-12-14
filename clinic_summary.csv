@@ -1,0 +1,7 @@
+clinic_id,branch_id,area,district,state,diabetes_patients,tested,high,high_pct,coverage_pct,stockout_product_days,product_months,revenue_inr,gross_margin_inr
+CL-01,CL-01,Hadapsar,Pune,Maharashtra,73,67,33,49.25,91.78,0,50,276140.20,62181.50
+CL-02,CL-02,Wakad,Pune,Maharashtra,67,61,32,52.46,91.04,15,50,279608.57,62248.38
+CL-03,CL-03,Nashik Road,Nashik,Maharashtra,64,58,36,62.07,90.62,26,50,200425.29,43560.18
+CL-04,CL-04,Rajarampuri,Kolhapur,Maharashtra,75,69,37,53.62,92.00,23,50,155690.28,33455.40
+CL-05,CL-05,Vidyanagar,Dharwad,Karnataka,61,55,23,41.82,90.16,33,50,210095.97,47480.67
+CL-06,CL-06,Tilakwadi,Belagavi,Karnataka,63,61,31,50.82,96.83,0,50,139659.33,30654.08
